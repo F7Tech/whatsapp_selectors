@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updated_at": "2026-01-05",
+  "notes": "Fallback local. Edite no GitHub e use whatsapp_selectors.remote_url.txt para URL RAW.",
+  "selectors": {
+    "ready_xpath": "xpath://div[@role='textbox']",
+    "chat_open_xpath": "xpath://footer//div[@role='textbox' and @contenteditable='true']",
+    "msg_box_xpath_candidates": [
+      "xpath://footer//div[@role='textbox' and @contenteditable='true']",
+      "xpath://footer//div[@contenteditable='true']",
+      "xpath://div[@role='textbox' and @contenteditable='true']"
+    ]
+  }
+}
